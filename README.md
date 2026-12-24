@@ -1019,6 +1019,10 @@ We mark work contributed by [Thinklab](http://thinklab.sjtu.edu.cn) with ⭐.
 
     *Wenzheng Pan, Shuyi Yan, Nuoyan Chen, Yiyang Qu, Jiale Ma, Junchi Yan*
 
+28. **Neural Cellular Automata for Combinatorial Optimization** Arxiv, 2026. [paper](https://arxiv.org/abs/2612.37874), [code](https://github.com/Idriss-Malek/NCACO)
+
+    *Idriss Malek, Abdessalam Ed-dib*
+
 ### [Vehicle Routing Problem](#content)
 
 1. **Learning to Perform Local Rewriting for Combinatorial Optimization.** NeurIPS, 2019. [paper](https://arxiv.org/abs/1810.00337), [code](https://github.com/facebookresearch/neural-rewriter)
@@ -1530,6 +1534,10 @@ We mark work contributed by [Thinklab](http://thinklab.sjtu.edu.cn) with ⭐.
 42. **⭐NLD4CO: Neural Langevin Dynamics for Combinatorial Optimization** NeurIPS (Spotlight), 2026. [paper](https://openreview.net/forum?id=mshiN8rReo), [code](https://github.com/Thinklab-SJTU/NLD4CO)
 
     *Jiale Ma, Wenzheng Pan, Binghao Cai, Xihe Zhang, Junchi Yan*
+
+43. **Neural Cellular Automata for Combinatorial Optimization** Arxiv, 2026. [paper](https://arxiv.org/abs/2612.37874), [code](https://github.com/Idriss-Malek/NCACO)
+
+    *Idriss Malek, Abdessalam Ed-dib*
 
 ### [Generalization](#content)
 
@@ -2098,6 +2106,10 @@ We mark work contributed by [Thinklab](http://thinklab.sjtu.edu.cn) with ⭐.
 14. **⭐UECO: A Unified Encoder for Neural Combinatorial Optimization with Iterative Edge-Node Reasoning** NeurIPS (Oral), 2026. [paper](https://openreview.net/forum?id=M2lqt23VO7), [code](https://github.com/Thinklab-SJTU/UECO)
 
     *Wenzheng Pan, Shuyi Yan, Nuoyan Chen, Yiyang Qu, Jiale Ma, Junchi Yan*
+
+15. **Neural Cellular Automata for Combinatorial Optimization** Arxiv, 2026. [paper](https://arxiv.org/abs/2612.37874), [code](https://github.com/Idriss-Malek/NCACO)
+
+    *Idriss Malek, Abdessalam Ed-dib*
 
 ### [Mixed Integer Programming](#content)
 
